@@ -1,10 +1,11 @@
 <!DOCTYPE html>
 <html>
-  <head>
-    <meta http-equiv="refresh" content="0; url=https://https://futurizate-3900f4cb.base44.app">
-    <title>Mi App</title>
-  </head>
-  <body>
-    <p>Redirigiendo a la app...</p>
-  </body>
+<head>
+<meta http-equiv="refresh" content="0; url=https://futurizate-3900f4cb.base44.app">
+<title>Futurízate</title>
+</head>
+<body>
+Redirigiendo a la app...
+</body>
 </html>
+
