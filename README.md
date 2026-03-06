@@ -1,2 +1,2 @@
 # Futurizate
-Descubre tu futuro educativo y profesional con Futurízate. Responde el test, explora más de100 carreras, compara favoritas y recibe recomendaciones 100% personalizadas según tus intereses, habilidades y estilo de vida. ¡Elige tu camino con confianza y claridad!
+Futurízate te ayuda a descubrir qué estudiar según quién eres realmente. Responde unas preguntas, explora más de 100 carreras, compáralas y encuentra opciones que encajen con tus intereses, habilidades y forma de ver el futuro. Una guía clara para tomar una de las decisiones más importantes.
