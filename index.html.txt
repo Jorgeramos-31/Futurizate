@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
   <head>
-    <meta http-equiv="refresh" content="0; URL='https://futurizate-3900f4cb.base44.app'" />
+    <meta http-equiv="refresh" content="0; url=https://https://futurizate-3900f4cb.base44.app">
     <title>Mi App</title>
   </head>
   <body>
